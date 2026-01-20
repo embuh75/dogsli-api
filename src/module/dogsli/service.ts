@@ -1,6 +1,6 @@
 import { DogsliModel } from "./model.js";
 import { db } from "../../config/firebase.js";
-import { uploader } from "../utils/uploader.js";
+import { uploader } from "../../utils/uploader.js";
 
 export const services = {
   create: async (data: DogsliModel.dogsliBody) => {
